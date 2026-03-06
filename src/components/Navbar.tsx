@@ -87,30 +87,6 @@ const featuresData = {
       path: "/features/mobile",
     },
   ],
-  intelligence: [
-    {
-      title: "AI Summaries",
-      desc: "Catch up on missed messages",
-      path: "/features/ai-summaries",
-      icon: "✨",
-    },
-    {
-      title: "Smart Replies",
-      desc: "AI-powered response suggestions",
-      path: "/features/smart-replies",
-      icon: "🤖",
-    },
-    {
-      title: "AI Search",
-      desc: "Find exactly what you need",
-      path: "/features/ai-search",
-    },
-    {
-      title: "Automated Notes",
-      desc: "AI-generated meeting notes",
-      path: "/features/automated-notes",
-    },
-  ],
   security: [
     {
       title: "Single Sign-On (SSO)",
