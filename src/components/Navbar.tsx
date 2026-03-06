@@ -813,28 +813,7 @@ export default function Navbar() {
                               ))}
                             </div>
                           </div>
-                          <div>
-                            <div className="font-bold text-xs text-gray-400 uppercase tracking-widest mb-4">
-                              Smart & AI Features
-                            </div>
-                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                              {featuresData.intelligence.map((item) => (
-                                <Link
-                                  key={item.title}
-                                  to={item.path}
-                                  className="block group"
-                                  onClick={() => setMobileMenuOpen(false)}
-                                >
-                                  <div className="font-bold text-gray-900 group-hover:text-primary">
-                                    {item.title}
-                                  </div>
-                                  <div className="text-sm text-gray-500">
-                                    {item.desc}
-                                  </div>
-                                </Link>
-                              ))}
-                            </div>
-                          </div>
+
                           <div>
                             <div className="font-bold text-xs text-gray-400 uppercase tracking-widest mb-4">
                               Media & Attachments
