@@ -1,7 +1,8 @@
-import { Link } from 'react-router-dom';
-import { ArrowRight, PlayCircle } from 'lucide-react';
-import HeroBackground from '../components/HeroBackground';
-import { motion } from 'motion/react';
+import AnimatedCards from "../components/HorizontalImageAnim";
+import HeroBackground from "../components/HeroBackground";
+import { ArrowRight, PlayCircle } from "lucide-react";
+import { motion } from "motion/react";
+import { Link } from "react-router-dom";
 
 export default function Home() {
   return (
@@ -85,38 +86,7 @@ export default function Home() {
       </section>
 
       {/* AI Section */}
-      <section className="bg-primary text-white py-24 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto text-center mb-16">
-          <h2 className="text-4xl md:text-6xl font-bold mb-6">
-            Work smarter with<br />AI-powered communication.
-          </h2>
-          <p className="text-xl max-w-3xl mx-auto text-white/90">
-            Elevate your team's productivity with intelligent features designed to save time and streamline workflows. From automated summaries to smart suggestions, AI is built into the core of WorkHolo.
-          </p>
-        </div>
-
-        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
-          <div className="bg-white rounded-xl overflow-hidden shadow-xl">
-            <div className="p-6 border-b border-gray-100 bg-primary-bg">
-              <h3 className="text-xl font-bold text-primary">Smart & AI Features</h3>
-            </div>
-            <div className="p-6 space-y-6 text-gray-600">
-              <div className="pb-6 border-b border-gray-100 font-medium hover:text-primary cursor-pointer transition-colors">AI Message Summaries: Catch up instantly</div>
-              <div className="pb-6 border-b border-gray-100 font-medium hover:text-primary cursor-pointer transition-colors">Smart Reply Suggestions: Respond faster</div>
-              <div className="pb-6 border-b border-gray-100 font-medium hover:text-primary cursor-pointer transition-colors">Automated Meeting Notes: Focus on the discussion</div>
-              <div className="font-medium hover:text-primary cursor-pointer transition-colors">AI-Powered Search: Find exactly what you need</div>
-            </div>
-          </div>
-          <div className="relative rounded-xl overflow-hidden shadow-2xl">
-            <img 
-              src="https://picsum.photos/seed/ai-agent/800/600" 
-              alt="AI Agent Interface" 
-              className="w-full h-auto object-cover"
-              referrerPolicy="no-referrer"
-            />
-          </div>
-        </div>
-      </section>
+     <AnimatedCards/>
 
       {/* Tabs Section */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-white">

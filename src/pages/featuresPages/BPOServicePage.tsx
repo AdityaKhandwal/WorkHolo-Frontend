@@ -1,7 +1,7 @@
-import { useParams, Navigate, Link } from 'react-router-dom';
-import { motion } from 'motion/react';
-import { bpoServicesContent } from '../data/bpoServices';
-import { ArrowRight, CheckCircle2 } from 'lucide-react';
+import { ArrowRight, CheckCircle2 } from "lucide-react";
+import { motion } from "motion/react";
+import { Link, Navigate, useParams } from "react-router-dom";
+import { bpoServicesContent } from "../../data/bpoServices";
 
 export default function BPOServicePage() {
   const { serviceId, industryId } = useParams();
