@@ -1,8 +1,10 @@
 import AdminDashBoard from "./pages/featuresPages/AdminDashBoard";
 import AuditLogs from "./pages/featuresPages/AuditLogs";
 import BPOServicePage from "./pages/featuresPages/BPOServicePage";
+import BlogApp from "./pages/Resources/Blog";
 import Channels from "./pages/featuresPages/Channels";
 import CreateOrganization from "./pages/featuresPages/CreateOrganization";
+import CustomerService from "./pages/Resources/CustomerStories";
 import CustomerServicePage from "./pages/solutionPages/CustomerServices";
 import DataEncryption from "./pages/featuresPages/DataEncryption";
 import DirectMessaging from "./pages/featuresPages/Messaging";
@@ -21,6 +23,7 @@ import Navbar from "./components/Navbar";
 import OrganizedTeam from "./pages/featuresPages/OrganizedTeam";
 import RealTimeMessaging from "./pages/featuresPages/RealTimeMessaging";
 import RecruitmentCalling from "./pages/solutionPages/HumanResources";
+import ResourcesLibrary  from "./pages/Resources/ResourceLibrary";
 import RetailPage from "./pages/solutionPages/Retail";
 import RoleBasedAccess from "./pages/featuresPages/RoleBasedAccess";
 import SSO from "./pages/featuresPages/SSO";
@@ -29,6 +32,9 @@ import SmallBussinesses from "./pages/solutionPages/SmallBussinesses";
 import TechnologyPage from "./pages/solutionPages/Technology";
 import TwoFactorAuthPage from "./pages/featuresPages/TwoFactorAuth";
 import UserManagemenet from "./pages/featuresPages/User-Management";
+import WhatsNew from "./pages/Resources/WhatsNew";
+import WorkHoloCertified from "./pages/Resources/WorkHoloCertified";
+import WorkHoloMarketplace from "./pages/Resources/WorkHoloMarketPlace";
 
 import {
   BrowserRouter as Router,
@@ -156,6 +162,13 @@ export default function () {
               path="/solutions/health"
               element={<HealthAndLifeSciences />}
             />
+
+            <Route path="/resources/library" element={<ResourcesLibrary />} />
+            <Route path="/resources/stories" element={<CustomerService />} />
+            <Route path="/resources/blog" element={<BlogApp />} />
+            <Route path="/resources/whats-new" element={<WhatsNew />} />
+            <Route path="/resources/marketplace" element={<WorkHoloMarketplace />} />
+            <Route path="/resources/certified" element={<WorkHoloCertified />} />
           </Routes>
         </main>
         <Footer />

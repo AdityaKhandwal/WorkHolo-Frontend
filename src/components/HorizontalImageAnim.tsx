@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-const SLIDE_DURATION = 5000; // 3 seconds
+const SLIDE_DURATION = 4000; // 3 seconds
 const SLIDE_HEIGHT = 480;
 
 const options = [
