@@ -1080,7 +1080,7 @@ export default function Navbar() {
                 </div>
 
                 <Link
-                  to="/pricing"
+                  to="navbar/pricing"
                   className="block py-2 text-lg font-bold text-gray-900"
                   onClick={() => setMobileMenuOpen(false)}
                 >
