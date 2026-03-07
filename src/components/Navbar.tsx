@@ -634,7 +634,7 @@ export default function Navbar() {
               </div>
 
               <Link
-                to="/enterprise"
+                to="navbar/enterprise"
                 className="text-sm font-bold text-gray-800 hover:text-primary h-full flex items-center transition-colors"
               >
                 Enterprise
@@ -710,7 +710,7 @@ export default function Navbar() {
               </div>
 
               <Link
-                to="/pricing"
+                to="navbar/pricing"
                 className="text-sm font-bold text-gray-800 hover:text-primary h-full flex items-center transition-colors"
               >
                 Pricing
@@ -1034,7 +1034,7 @@ export default function Navbar() {
                 </div>
 
                 <Link
-                  to="/enterprise"
+                  to="navbar/enterprise"
                   className="block py-2 text-lg font-bold text-gray-900"
                   onClick={() => setMobileMenuOpen(false)}
                 >
